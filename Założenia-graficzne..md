@@ -1,7 +1,6 @@
-1. Ekran powitalny:
-<p>(http://postimg.org/image/hsz1mnck3/)</p>
+1. Ekran powitalny:(http://postimg.org/image/hsz1mnck3/)
 2. Widok menu : 
-<p>(http://postimg.org/image/5jwsp3d51/)</p>
+(http://postimg.org/image/5jwsp3d51/)
 3. Widok po kliknięciu "Wznów"(jeśli jest aktywny):
 
 4. Widok po kliknięciu "Nowa Gra":
