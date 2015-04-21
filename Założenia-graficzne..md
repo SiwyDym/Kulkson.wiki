@@ -1,5 +1,5 @@
 1. Ekran powitalny:
-![](http://postimg.org/image/3mqvmry5v/)
+![](<a href='http://postimg.org/image/3mqvmry5v/' target='_blank'><img src='http://s21.postimg.org/3mqvmry5v/ekran_powitalny.jpg' border='0' alt="ekran powitalny" /></a>)
 
 1. Widok menu : 
 
