@@ -6,5 +6,6 @@
 4. Widok po kliknięciu "Nowa Gra":
 (http://postimg.org/image/70qynf4ph/)
 5. Widok po kliknięciu "Opcje":
-(http://postimg.org/image/i20j2pj8d/)
+
 6. Widok po kliknięciu "Wyjdź":
+(http://postimg.org/image/i20j2pj8d/)
