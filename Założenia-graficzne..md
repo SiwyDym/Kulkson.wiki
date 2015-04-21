@@ -5,7 +5,7 @@
 3. Widok po kliknięciu "Wznów"(jeśli jest aktywny):
 
 4. Widok po kliknięciu "Nowa Gra":
-
+<p>http://postimg.org/image/70qynf4ph/</p>
 5. Widok po kliknięciu "Opcje":
 
 6. Widok po kliknięciu "Wyjdź":
