@@ -1,5 +1,5 @@
 1. Ekran powitalny:
-(http://postimg.org/image/hsz1mnck3/)
+<p>(http://postimg.org/image/hsz1mnck3/)</p>
 2. Widok menu : 
 (http://postimg.org/image/5jwsp3d51/)
 3. Widok po kliknięciu "Wznów"(jeśli jest aktywny):
