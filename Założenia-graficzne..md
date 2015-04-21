@@ -1,11 +1,11 @@
 1. Ekran powitalny:
 (http://postimg.org/image/3mqvmry5v/)
-1. Widok menu : 
+2. Widok menu : 
+(http://postimg.org/image/5jwsp3d51/)
+3. Widok po kliknięciu "Wznów"(jeśli jest aktywny):
+![](http://postimg.org/image/5jwsp3d51/)
+4. Widok po kliknięciu "Nowa Gra":
 
-2. Widok po kliknięciu "Wznów"(jeśli jest aktywny):
+5. Widok po kliknięciu "Opcje":
 
-3. Widok po kliknięciu "Nowa Gra":
-
-4. Widok po kliknięciu "Opcje":
-
-5. Widok po kliknięciu "Wyjdź":
+6. Widok po kliknięciu "Wyjdź":
