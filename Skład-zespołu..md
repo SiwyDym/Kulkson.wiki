@@ -1,4 +1,4 @@
 # Skład zespołu: 
-###*  Marek Siwiec: Tło, facebook.
-###*  Marcin Nowak: Menu, detekcja kolizji.
-###*  Dawid Nowocień: Postać Kulksona, przeszkody.
+###*  Marek Siwiec: Fabuła, tekst, Tło, facebook.
+###*  Marcin Nowak: kolory, Menu, detekcja kolizji.
+###*  Dawid Nowocień: kąty i proste, Postać Kulksona, przeszkody.
