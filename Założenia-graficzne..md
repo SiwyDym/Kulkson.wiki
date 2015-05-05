@@ -1,5 +1,5 @@
 1. Ekran powitalny:
-(http://postimg.org/image/hsz1mnck3.jpg)
+(http://postimg.org/image/hsz1mnck3)
 
 2. Widok menu : 
 (http://postimg.org/image/5jwsp3d51/)
