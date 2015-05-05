@@ -11,7 +11,7 @@ _3. Widok po kliknięciu "Nowa Gra":_
 
 _4. Widok po kliknięciu "Opcje":_
 
-![](http://images69.fotosik.pl/862/049cfab4c5437be0med.png)
+![](http://s2.ifotos.pl/img/opcjejpg_wwnsnpq.jpg)
 
 _5. Widok po kliknięciu "Wyjdź":_
 
