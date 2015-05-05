@@ -1,6 +1,4 @@
-1. Ekran powitalny:
-(http://postimg.org/image/hsz1mnck3/)
-![Szkic GUI aplikacji](http://images66.fotosik.pl/791/0384009ad55e2f92.jpg)
+![1. Ekran powitalny:](http://postimg.org/image/hsz1mnck3.jpg)
 
 2. Widok menu : 
 (http://postimg.org/image/5jwsp3d51/)
