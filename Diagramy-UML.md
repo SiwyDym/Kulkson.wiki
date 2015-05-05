@@ -11,4 +11,4 @@
 ![](http://images69.fotosik.pl/862/7a95c9f91ef297a6med.png)
 
 ### * _Diagram aktywności:_
-![](http://images70.fotosik.pl/861/3d0c14d26e1fc799med.png)
+![](http://s5.ifotos.pl/img/diagramKl_wwnwhrq.png)
