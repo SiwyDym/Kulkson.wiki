@@ -1,7 +1,9 @@
 _1. Ekran powitalny:_
+
 ![](http://images67.fotosik.pl/862/0adda8b4e8036ea5med.png)
 
 _2. Widok menu :_ 
+
 ![](http://images68.fotosik.pl/862/848b2a5c8666c8bbmed.png)
 
 _3. Widok po kliknięciu "Nowa Gra":_
