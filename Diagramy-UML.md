@@ -8,7 +8,7 @@
 ![](http://images68.fotosik.pl/862/21eb9509563fe737med.png)
 
 ### * _Diagram klasy:_
-![](http://images69.fotosik.pl/862/7a95c9f91ef297a6med.png)
+![](http://s5.ifotos.pl/img/diagramKl_wwnwhrq.png)
 
 ### * _Diagram aktywności:_
-![](http://s5.ifotos.pl/img/diagramKl_wwnwhrq.png)
+![](http://s5.ifotos.pl/img/aktywnosc_wwnwhnq.png)
