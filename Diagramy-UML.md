@@ -5,7 +5,7 @@
 ![](http://images70.fotosik.pl/861/4fe33034e9f1d07dmed.png)
 
 ### * _Diagram sekwencji:_
-![](http://images68.fotosik.pl/862/f3a875d89666109cmed.png)
+![](http://images68.fotosik.pl/862/21eb9509563fe737med.png)
 
 ### * _Diagram klasy:_
 
