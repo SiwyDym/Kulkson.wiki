@@ -15,4 +15,4 @@ _4. Widok po kliknięciu "Opcje":_
 
 _5. Widok po kliknięciu "Wyjdź":_
 
-![](http://images70.fotosik.pl/861/3f94bd56cba53452med.png)
+![](http://s10.ifotos.pl/img/kulkajpeg_wwnsnre.jpg)
