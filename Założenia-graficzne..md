@@ -10,7 +10,9 @@ _3. Widok po kliknięciu "Nowa Gra":_
 
 
 _4. Widok po kliknięciu "Opcje":_
-(http://postimg.org/image/6p1z2j6tx/)
+
+![](http://images69.fotosik.pl/862/049cfab4c5437be0med.png)
 
 _5. Widok po kliknięciu "Wyjdź":_
-(http://postimg.org/image/i20j2pj8d/)
+
+![](http://images70.fotosik.pl/861/3f94bd56cba53452med.png)
